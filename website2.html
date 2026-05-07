@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:linear-gradient(135deg,#e9bcec,#ffbbe7);
+    min-height:100vh;
+    padding:40px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.title{
+    text-align:center;
+    color:black;
+    margin-bottom:50px;
+}
+
+.title h1{
+    font-size:48px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.15);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.avatar{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:white;
+    color:#764ba2;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.name{
+    margin-top:20px;
+    font-size:24px;
+}
+
+.role{
+    margin-top:10px;
+    opacity:0.8;
+}
+
+.footer{
+    text-align:center;
+    color:white;
+    margin-top:50px;
+    opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">
+<h1>Welcome Onboard</h1>
+<h2>23rd March Associates</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="avatar">YK</div>
+<div class="name">Yaminipriya K</div>
+<div class="role">Python + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">SB</div>
+<div class="name">Sirisanjana B</div>
+<div class="role">Python + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">SK</div>
+<div class="name">Shashank Kadasani</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">SP</div>
+<div class="name">Siriki Praveen</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">BC</div>
+<div class="name">Bharath Chandra</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">MM</div>
+<div class="name">Manoj M</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">SK</div>
+<div class="name">Sai Kiran</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">SS</div>
+<div class="name">Sakshi Shelar</div>
+<div class="role">Java + CSP</div>
+</div>
+
+<div class="card">
+<div class="avatar">MS</div>
+<div class="name">Mudrika Sharma</div>
+<div class="role">Python + CSP</div>
+</div>
+
+</div>
+
+<div class="footer">
+Wishing all associates a successful and exciting journey ahead!
+</div>
+
+</div>
+
+</body>
+</html>
